@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.zig-cache/
+zig-out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
